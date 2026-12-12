@@ -1,56 +1,45 @@
 <div align="center">
 
-# Hi, I'm Asyraf Mubarak <img src="./img/Hi.gif" width="32px" alt="Hi">
+# Hi, I'm Asyraf Mubarak <img src="./img/Hi.gif" width="32" alt="">
 
-### Software Engineering Student | Backend Systems · Linux Infrastructure · Defensive Security
+**Software engineering student · Backend systems · Linux infrastructure · Defensive security**
 
-![Laravel](https://img.shields.io/badge/Backend-Laravel-red?logo=laravel&logoColor=white)
-![Go](https://img.shields.io/badge/Backend-Go-00ADD8?logo=go&logoColor=white)
-![PHP](https://img.shields.io/badge/Language-PHP-777BB4?logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/Database-MySQL-4479A1?logo=mysql&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/OS-Arch%20Linux-1793D1?logo=archlinux&logoColor=white)
-![Docker](https://img.shields.io/badge/Infra-Docker-2496ED?logo=docker&logoColor=white)
+[Arch Blueprint](https://github.com/Asyraf2003/arch-blueprint) · [GlassPos](https://github.com/Asyraf2003/GlassPos) · [SchoolAI](https://github.com/Asyraf2003/schoolai) · [Email me](mailto:asyrafmubarak738@gmail.com)
 
 </div>
 
-## About
-
-I build production software for real operations and engineer my own Linux infrastructure. My priorities are **correctness, secure boundaries, automation, regression testing, and recovery**.
+I build software for a repair workshop and a school, and I write Rust tools for the Arch Linux laptop I use every day. I like turning questions from daily use into regression tests. What happens to stock when a sale is corrected? Should my laptop switch networks after a single strong Wi-Fi reading?
 
 ## Featured work
 
-### [GlassPos](https://github.com/Asyraf2003/GlassPos) · Production POS & Operations
+### [Arch Blueprint](https://github.com/Asyraf2003/arch-blueprint) · Linux workstation automation
 
-**Laravel 12 · PHP · MySQL · Hexagonal Architecture**
+**Rust · Arch Linux · systemd · Wayland · PipeWire · NetworkManager**
 
-- **Transaction integrity:** payments, refunds, stock, revisions, procurement, audits, and reconciled reports.
-- **Production impact:** replaced paper-based workshop operations; 30+ production updates without reported user-visible downtime.
-- **Verified snapshot (Sep 2026):** **1,849 passing tests · 14,308 assertions · 0 PHPStan errors**.
+I built a single CLI for my Zenbook's desktop session, audio routing, wireless connections and maintenance tasks. The Rust workspace separates decisions from the Linux tools that carry them out. That lets me test Wi-Fi selection with simulated scans and keep machine-specific settings in Git.
 
-### [SchoolAI](https://github.com/Asyraf2003/schoolai) · Secure Multilingual School Platform
+[Try the CLI](https://github.com/Asyraf2003/arch-blueprint#try-the-cli-without-installing) · [Follow a Wi-Fi decision](https://github.com/Asyraf2003/arch-blueprint#how-blueprint-chooses-wi-fi)
 
-**Laravel 13 · PHP · Tailwind CSS · S3-compatible storage** | [Live site](https://almustaqbal.sch.id)
+### [GlassPos](https://github.com/Asyraf2003/GlassPos) · Workshop point of sale
 
-- **Platform:** Indonesian/English/Arabic (RTL), CMS, admissions, and role-separated admin/teacher/student portals.
-- **Security:** nonce-based CSP, CSRF/XSS defenses, Google OAuth, secure sessions, account/role controls, and HTTPS policies.
-- **Verified snapshot (Oct 2026):** **304 tests · 3,487 assertions · clean dependency audits · green CI**.
+**Laravel 12 · PHP · MySQL · Pest · PHPStan**
 
-### Arch Blueprint · Linux Systems & Security (private repository)
+GlassPos replaced paper records at a repair workshop. A single sale can combine labor, parts from stock and outside purchases. The system tracks how corrections and refunds affect payments, inventory and reports so staff can reconcile them later.
 
-**Arch Linux · systemd · LUKS2/TPM2 · UKI · NetworkManager · Docker**
+[September 2026 checks](https://github.com/Asyraf2003/GlassPos#engineering-evidence) · 1,849 passing tests · 14,308 assertions · 0 PHPStan errors
 
-- **Systems engineering:** Git-managed native Arch configuration, package/boot ownership, bounded updates, and rollback-oriented recovery.
-- **Boot security:** LUKS2 encryption, TPM2 enrollment, signed PCR policies, UKI integration, token-selection safeguards, and native unseal verification.
-- **Infrastructure:** WireGuard, Tailscale, network automation, self-hosted Vaultwarden, and age-encrypted change-triggered backups.
-- **Engineering proof:** 16 boot-regression tests plus recovery and native encrypted-backup verification; full machine recovery is not claimed.
+### [SchoolAI](https://github.com/Asyraf2003/schoolai) · Multilingual school platform
 
-## Core strengths
+**Laravel 13 · PHP · Tailwind CSS · S3-compatible storage**
 
-**Backend & architecture:** PHP, Laravel, Go, REST APIs, SQL, Hexagonal Architecture, transactional consistency.  
-**Quality & security:** automated testing, PHPStan, CI, OAuth/RBAC, CSP/CSRF/XSS safeguards, secrets separation.  
-**Linux & infrastructure:** Arch Linux, Bash/Python automation, systemd, LUKS2, TPM2, WireGuard, Tailscale, Docker, Git.
+School staff manage admissions content and media in Indonesian, English and Arabic. The public site supports right-to-left layouts, and separate portals give administrators, teachers and students access to the tools for their roles.
 
-## Connect
+[Live site](https://almustaqbal.sch.id) · [October 2026 checks](https://github.com/Asyraf2003/schoolai#verification-snapshot) · 304 passing tests · 3,487 assertions
 
-- GitHub: [github.com/Asyraf2003](https://github.com/Asyraf2003)
-- Email: asyrafmubarak738@gmail.com
+## Tools I work with
+
+- **Backend** — PHP, Laravel, Go, REST APIs and SQL
+- **Systems** — Rust, Bash, Python, systemd, Docker, WireGuard and Tailscale
+- **Quality and security** — regression testing, static analysis, CI, OAuth, role-based access control and encrypted backups
+
+Reach me at [asyrafmubarak738@gmail.com](mailto:asyrafmubarak738@gmail.com).
