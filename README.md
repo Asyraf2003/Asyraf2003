@@ -14,9 +14,9 @@ I build software for a repair workshop and a school, and I write Rust tools for 
 
 ### [Arch Blueprint](https://github.com/Asyraf2003/arch-blueprint) · Linux workstation automation
 
-**Rust · Arch Linux · systemd · Wayland · PipeWire · NetworkManager**
+**Rust · Arch Linux · Wayland · labwc · systemd · PipeWire · NetworkManager**
 
-I built a single CLI for my Zenbook's desktop session, audio routing, wireless connections and maintenance tasks. The Rust workspace separates decisions from the Linux tools that carry them out. That lets me test Wi-Fi selection with simulated scans and keep machine-specific settings in Git.
+I wrote a Rust CLI and background services for my Zenbook. They start a Wayland session with labwc, manage live wallpapers with mpvpaper and route audio between devices. I can test how the laptop chooses a Wi-Fi access point by replaying scans without touching the network.
 
 [Try the CLI](https://github.com/Asyraf2003/arch-blueprint#try-the-cli-without-installing) · [Follow a Wi-Fi decision](https://github.com/Asyraf2003/arch-blueprint#how-blueprint-chooses-wi-fi)
 
@@ -36,10 +36,16 @@ School staff manage admissions content and media in Indonesian, English and Arab
 
 [Live site](https://almustaqbal.sch.id) · [October 2026 checks](https://github.com/Asyraf2003/schoolai#verification-snapshot) · 304 passing tests · 3,487 assertions
 
+## Projects in development
+
+- **MiawPOS** · [Go API](https://github.com/Asyraf2003/meawpos-api) and [React client](https://github.com/Asyraf2003/miawpos-ui). What if a cashier loses the connection just after a sale goes through? The client reuses the same key on retry so the server can return the original sale.
+- **[AsCloud](https://github.com/Asyraf2003/ascloud-api)** · A Go API and worker for static sites. A ZIP upload becomes a versioned release on S3, so a site owner can switch back to an earlier version without uploading it again.
+
 ## Tools I work with
 
 - **Backend** — PHP, Laravel, Go, REST APIs and SQL
-- **Systems** — Rust, Bash, Python, systemd, Docker, WireGuard and Tailscale
+- **Frontend** — TypeScript, React, Vite and Tailwind CSS
+- **Systems** — Rust, Arch Linux, Wayland, labwc, systemd and Docker
 - **Quality and security** — regression testing, static analysis, CI, OAuth, role-based access control and encrypted backups
 
 Reach me at [asyrafmubarak738@gmail.com](mailto:asyrafmubarak738@gmail.com).
