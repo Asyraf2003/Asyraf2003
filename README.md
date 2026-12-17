@@ -4,7 +4,7 @@
 
 **Software engineering student · Backend systems · Linux infrastructure · Defensive security**
 
-[Arch Blueprint](https://github.com/Asyraf2003/arch-blueprint) · [GlassPos](https://github.com/Asyraf2003/GlassPos) · [SchoolAI](https://github.com/Asyraf2003/schoolai) · [Email me](mailto:asyrafmubarak738@gmail.com)
+[Arch Blueprint](https://github.com/Asyraf2003/arch-blueprint) · [GlassPos](https://github.com/Asyraf2003/GlassPos) · [SchoolAI](https://github.com/Asyraf2003/schoolai) · [AI Thinking](https://github.com/Asyraf2003/ai-thinking) · [Email me](mailto:asyrafmubarak738@gmail.com)
 
 </div>
 
@@ -35,6 +35,14 @@ GlassPos replaced paper records at a repair workshop. A single sale can combine 
 School staff manage admissions content and media in Indonesian, English and Arabic. The public site supports right-to-left layouts, and separate portals give administrators, teachers and students access to the tools for their roles.
 
 [Live site](https://almustaqbal.sch.id) · [October 2026 checks](https://github.com/Asyraf2003/schoolai#verification-snapshot) · 304 passing tests · 3,487 assertions
+
+### [AI Thinking](https://github.com/Asyraf2003/ai-thinking) · Portable AI skills and workflows
+
+**Markdown · Rust · Git · Cross-vendor AI tooling**
+
+A long-term home for my curated AI skills, operating principles and handoff protocols. The goal is to tune how AI assistants work once, use the same rules across different tools and models, and restore the entire setup from Git on a new machine. Instructions stay readable in Markdown, measurable tooling moves to Rust when deterministic execution matters, and decisions stay tracked so any new session can pick up without prior chat history.
+
+[Blueprint](https://github.com/Asyraf2003/ai-thinking/blob/main/control/BLUEPRINT.md) · [Working principles](https://github.com/Asyraf2003/ai-thinking/blob/main/PERSONALITY.md)
 
 ## Projects in development
 
